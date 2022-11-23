@@ -1,0 +1,1 @@
+Velkommen til vores OOP-Sprint. Dette projekt er udarbejdet som en del af workshoppen i OOP-kurset på 1. semester af software engineering elever. 
