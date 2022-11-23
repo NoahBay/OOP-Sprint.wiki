@@ -8,4 +8,4 @@ CRC-Kort:
 
 
 UML Diagram:
-![image](https://user-images.githubusercontent.com/112689802/203550301-c75bdde7-ad81-497a-92fe-4bf0431c04c9.png)
+![image](https://user-images.githubusercontent.com/112689802/203552780-f72e10a8-1ef3-4f67-8758-5b3da9f008f8.png)
